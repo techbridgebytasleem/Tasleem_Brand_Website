@@ -32,6 +32,16 @@ export const badgeCategories: BadgeCategory[] = [
     description: 'Amazon Web Services Cloud Architecture & AI Expertise',
     badges: [
       {
+        id: 'aws-ai-developer-tools-champion',
+        name: 'AWS AI Developer Tools Champion',
+        issuer: 'Amazon Web Services',
+        issueDate: 'Dec 2026',
+        credlyUrl: 'https://www.credly.com/badges/e45b63ad-e246-4f42-91e2-3cb3d32ef583/public_url',
+        category: 'AWS',
+        color: '#FF9900',
+        icon: 'CloudIcon',
+      },
+      {
         id: 'aws-ai-business-strategist',
         name: 'AWS AI Business Strategist',
         issuer: 'Amazon Web Services',
@@ -81,6 +91,16 @@ export const badgeCategories: BadgeCategory[] = [
         issuer: 'Amazon Web Services',
         issueDate: 'Oct 2026',
         credlyUrl: 'https://www.credly.com/badges/e0cbb259-36a3-4f7d-a706-8ce88a5a0fe0/public_url',
+        category: 'AWS',
+        color: '#FF9900',
+        icon: 'CloudIcon',
+      },
+      {
+        id: 'aws-cloud-quest-generative-ai-practitioner',
+        name: 'AWS Cloud Quest: Generative AI Practitioner',
+        issuer: 'Amazon Web Services',
+        issueDate: 'Dec 2026',
+        credlyUrl: 'https://www.credly.com/badges/3af8ff6a-7da2-46d7-9639-5151f350b31e/public_url',
         category: 'AWS',
         color: '#FF9900',
         icon: 'CloudIcon',
