@@ -242,7 +242,7 @@ export default function CertificationsSection() {
         {/* LinkedIn credentials CTA */}
         <div className="mt-8 text-center">
           <a
-            href="https://www.linkedin.com/in/tasleem-soudagar"
+            href="https://www.linkedin.com/in/tasleembanu"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 text-sm text-gold hover:text-accent transition-colors border-b border-gold/40 hover:border-accent pb-0.5"
