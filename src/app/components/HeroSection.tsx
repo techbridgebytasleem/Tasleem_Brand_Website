@@ -6,6 +6,7 @@ import Icon from '@/components/ui/AppIcon';
 
 const stats = [
   { value: '20', label: 'Years Experience' },
+  { value: '4', label: 'Employers' },
   { value: '3', label: 'Cloud Platforms' },
   { value: '16+', label: 'Certifications' },
 ];
