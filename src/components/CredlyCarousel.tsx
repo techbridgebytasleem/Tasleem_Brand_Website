@@ -69,7 +69,7 @@ export default function CredlyCarousel() {
               </h2>
               <p className="text-muted-foreground mt-4 max-w-2xl text-sm leading-relaxed">
                 Comprehensive certifications across AWS, Google Cloud, and AI/GenAI technologies.
-                All credentials verified and publicly available on Credly.
+                All credentials verified and publicly available on Credly - https://www.credly.com/users/tasleem-banu-gundabaudi/badges/credly
               </p>
             </div>
           </div>
