@@ -20,7 +20,7 @@ export default function Footer() {
         {/* Right: Links */}
         <div className="flex items-center gap-6 text-sm text-muted-foreground">
           <a
-            href="https://www.linkedin.com/in/tasleem-soudagar"
+            href="https://www.linkedin.com/in/tasleembanu"
             target="_blank"
             rel="noopener noreferrer"
             className="hover:text-gold transition-colors flex items-center gap-1.5"
