@@ -16,7 +16,7 @@ const skillGroups: SkillGroup[] = [
     category: 'Cloud Platforms',
     icon: 'CloudIcon',
     color: '#D4AF37',
-    skills: ['Amazon Web Services (AWS)', 'Google Cloud Platform (GCP)', 'Microsoft Azure', 'Multi-Cloud Architecture', 'Cloud Migration Strategy'],
+    skills: ['Amazon Web Services (AWS)', 'AWS AI/ML Services', 'Generative AI (GenAI)', 'Cloud Cost Optimization', 'Google Cloud Platform (GCP)', 'Microsoft Azure', 'Multi-Cloud Architecture', 'Cloud Migration Strategy'],
     colSpan: 'lg:col-span-2',
   },
   {
