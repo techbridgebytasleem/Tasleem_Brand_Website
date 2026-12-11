@@ -114,7 +114,7 @@ export default function HeroSection() {
                 Get In Touch
               </a>
               <a
-                href="https://www.linkedin.com/in/tasleem-soudagar"
+                href="https://www.linkedin.com/in/tasleembanu"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center justify-center gap-2 px-6 py-3 border border-gold/40 text-gold rounded-lg font-semibold text-sm hover:bg-gold/10 transition-all duration-200"
